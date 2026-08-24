@@ -27,7 +27,7 @@ async def cortex_sidebar(ctx, **kwargs) -> ui.UINode:
         return ui.Stack(direction="v", gap=3, align="stretch", children=[
             ui.Button("Где взять API key?", variant="ghost", size="sm", icon="HelpCircle",
                       on_click=ui.Call("__panel__cortex_connect_help")),
-            ui.Form(action="connect_cortex_xdr", submit_label="Подключить тенант", full_width=True, children=[
+            ui.Form(action="connect_cortex_xdr", submit_label="Подключить тенант", children=[
                 ui.Stack(direction="v", gap=1, align="stretch", children=[
                     ui.Text("Название (опционально)", variant="label"),
                     ui.Input(param_name="label", placeholder="Acme SOC Tenant"),
@@ -50,11 +50,11 @@ async def cortex_sidebar(ctx, **kwargs) -> ui.UINode:
     return ui.Stack(direction="v", gap=3, align="stretch", children=[
         ui.Text(conn.get("label") or conn.get("fqdn", ""), variant="subtitle"),
         ui.Divider(),
-        ui.ListItem(label="Incidents", icon="AlertTriangle", on_click=ui.Call("__panel__cortex_incidents")),
-        ui.ListItem(label="Alerts", icon="Bell", on_click=ui.Call("__panel__cortex_alerts")),
-        ui.ListItem(label="Endpoints", icon="Monitor", on_click=ui.Call("__panel__cortex_endpoints")),
-        ui.ListItem(label="IOCs", icon="Fingerprint", on_click=ui.Call("__panel__cortex_iocs")),
-        ui.ListItem(label="Health audit", icon="ShieldCheck", on_click=ui.Call("__panel__cortex_audit")),
+        ui.ListItem(id="cortex_incidents", title="Incidents", icon="AlertTriangle", on_click=ui.Call("__panel__cortex_incidents")),
+        ui.ListItem(id="cortex_alerts", title="Alerts", icon="Bell", on_click=ui.Call("__panel__cortex_alerts")),
+        ui.ListItem(id="cortex_endpoints", title="Endpoints", icon="Monitor", on_click=ui.Call("__panel__cortex_endpoints")),
+        ui.ListItem(id="cortex_iocs", title="IOCs", icon="Fingerprint", on_click=ui.Call("__panel__cortex_iocs")),
+        ui.ListItem(id="cortex_audit", title="Health audit", icon="ShieldCheck", on_click=ui.Call("__panel__cortex_audit")),
         ui.Divider(),
         _settings_button(),
     ])
