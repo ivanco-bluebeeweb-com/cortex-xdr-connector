@@ -1,0 +1,20 @@
+{
+  "connect_cortex_xdr": 0,
+  "disconnect_cortex_xdr": 0,
+  "list_connections": 0,
+  "list_endpoints": 8,
+  "list_incidents": 8,
+  "get_incident": 8,
+  "list_alerts": 8,
+  "list_iocs": 8,
+  "list_scripts": 8,
+  "isolate_endpoint": 16,
+  "unisolate_endpoint": 16,
+  "update_incident": 16,
+  "create_ioc": 16,
+  "remove_ioc": 16,
+  "scan_endpoint": 20,
+  "run_script": 20,
+  "get_script_run_results": 20,
+  "audit_cortex_tenant": 40
+}
