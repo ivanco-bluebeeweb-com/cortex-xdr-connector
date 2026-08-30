@@ -46,7 +46,16 @@ ext = Extension(
     system=False,
 )
 
-chat = ChatExtension(ext)
+chat = ChatExtension(
+    ext,
+    tool_name="cortex_xdr",
+    description=(
+        "Cortex XDR Connector -- connect your own Palo Alto Networks Cortex "
+        "XDR tenant via FQDN plus API key, then triage Incidents and Alerts, "
+        "manage Endpoints (isolate/reconnect, scan), maintain the IOC "
+        "allow/block list, run response Scripts, and audit tenant health."
+    ),
+)
 
 
 @ext.health_check

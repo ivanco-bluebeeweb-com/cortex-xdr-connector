@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.11.0",
+  "sdk_version": "5.13.0",
   "app_id": "cortex-xdr-connector",
   "version": "0.1.0",
   "name": "Cortex XDR (Palo Alto Networks)",
@@ -143,7 +143,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_connections",
@@ -336,7 +336,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "disconnect_cortex_xdr",
@@ -449,7 +449,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_incidents",
@@ -680,7 +680,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "get_incident",
@@ -818,7 +818,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "update_incident",
@@ -982,7 +982,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_alerts",
@@ -1222,7 +1222,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_endpoints",
@@ -1462,7 +1462,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "isolate_endpoint",
@@ -1611,7 +1611,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "unisolate_endpoint",
@@ -1760,7 +1760,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "scan_endpoint",
@@ -1912,7 +1912,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_iocs",
@@ -2141,7 +2141,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "create_ioc",
@@ -2315,7 +2315,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "remove_ioc",
@@ -2434,7 +2434,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "list_scripts",
@@ -2635,7 +2635,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "run_script",
@@ -2768,7 +2768,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "get_script_run_results",
@@ -2982,7 +2982,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     },
     {
       "name": "audit_cortex_tenant",
@@ -3211,7 +3211,7 @@
       "background": false,
       "long_running": false,
       "scopes": [],
-      "owner_chat_tool": "tool_cortex-xdr-connector_chat"
+      "owner_chat_tool": "cortex_xdr"
     }
   ],
   "signals": [],
