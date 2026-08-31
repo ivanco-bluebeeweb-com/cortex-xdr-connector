@@ -69,7 +69,7 @@ async def get_incident(ctx, params: GetIncidentParams) -> ActionResult:
     incident = body.get("incident") or {}
     if not incident:
         return ActionResult.error(f"Incident '{params.incident_id}' not found.")
-    return ActionResult.success(data=_to_incident(incident))
+    return ActionResult.success(data=_to_incident(incident), summary="Incident retrieved.")
 
 
 @chat.function(
