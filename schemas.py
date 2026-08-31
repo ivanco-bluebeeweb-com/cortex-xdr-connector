@@ -31,6 +31,8 @@ class ProviderConnection(sdl.Entity):
 
 
 class ProviderConnectionList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[ProviderConnection] = []
 
 
@@ -39,6 +41,8 @@ class DisconnectCortexXdrParams(BaseModel):
 
 
 class DeleteResult(sdl.Entity):
+    id: str = ""
+    title: str = ""
     deleted: bool = False
 
 
@@ -51,6 +55,8 @@ class ListIncidentsParams(BaseModel):
 
 
 class CortexIncident(sdl.Entity):
+    id: str = ""
+    title: str = ""
     incident_id: str = ""
     description: str = ""
     severity: str = ""
@@ -64,6 +70,8 @@ class CortexIncident(sdl.Entity):
 
 
 class IncidentList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[CortexIncident] = []
 
 
@@ -90,6 +98,8 @@ class ListAlertsParams(BaseModel):
 
 
 class CortexAlert(sdl.Entity):
+    id: str = ""
+    title: str = ""
     alert_id: str = ""
     name: str = ""
     severity: str = ""
@@ -100,6 +110,8 @@ class CortexAlert(sdl.Entity):
 
 
 class AlertList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[CortexAlert] = []
 
 
@@ -112,6 +124,8 @@ class ListEndpointsParams(BaseModel):
 
 
 class CortexEndpoint(sdl.Entity):
+    id: str = ""
+    title: str = ""
     endpoint_id: str = ""
     endpoint_name: str = ""
     endpoint_status: str = ""
@@ -122,6 +136,8 @@ class CortexEndpoint(sdl.Entity):
 
 
 class EndpointList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[CortexEndpoint] = []
 
 
@@ -143,6 +159,8 @@ class ListIocsParams(BaseModel):
 
 
 class CortexIoc(sdl.Entity):
+    id: str = ""
+    title: str = ""
     indicator: str = ""
     ioc_type: str = ""
     severity: str = ""
@@ -152,6 +170,8 @@ class CortexIoc(sdl.Entity):
 
 
 class IocList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[CortexIoc] = []
 
 
@@ -177,6 +197,8 @@ class ListScriptsParams(BaseModel):
 
 
 class CortexScript(sdl.Entity):
+    id: str = ""
+    title: str = ""
     script_uid: str = ""
     name: str = ""
     description: str = ""
@@ -184,6 +206,8 @@ class CortexScript(sdl.Entity):
 
 
 class ScriptList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[CortexScript] = []
 
 
@@ -196,6 +220,8 @@ class RunScriptParams(BaseModel):
 
 
 class ActionResultRef(sdl.Entity):
+    id: str = ""
+    title: str = ""
     action_id: str = ""
     status: str = ""
 
@@ -206,6 +232,8 @@ class GetScriptRunResultsParams(BaseModel):
 
 
 class ScriptRunResult(sdl.Entity):
+    id: str = ""
+    title: str = ""
     endpoint_id: str = ""
     status: str = ""
     exit_code: int = 0
@@ -214,6 +242,8 @@ class ScriptRunResult(sdl.Entity):
 
 
 class ScriptRunResultList(sdl.Entity):
+    id: str = ""
+    title: str = ""
     items: list[ScriptRunResult] = []
 
 
@@ -225,12 +255,16 @@ class AuditCortexTenantParams(BaseModel):
 
 
 class AuditFinding(sdl.Entity):
+    id: str = ""
+    title: str = ""
     kind: str = ""
     detail: str = ""
     severity: str = ""
 
 
 class AuditReport(sdl.Entity):
+    id: str = ""
+    title: str = ""
     connection_id: str = ""
     open_incidents: int = 0
     unassigned_high_critical: int = 0
