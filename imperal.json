@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "cortex-xdr-connector",
   "version": "0.1.0",
   "name": "Cortex XDR (Palo Alto Networks)",
@@ -248,17 +248,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -324,10 +319,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ProviderConnectionList",
         "type": "object",
         "x-sdl": "entity"
@@ -364,17 +355,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -437,10 +423,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -487,17 +469,12 @@
           "CortexIncident": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -581,10 +558,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CortexIncident",
             "type": "object",
             "x-sdl": "entity"
@@ -592,17 +565,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -668,10 +636,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IncidentList",
         "type": "object",
         "x-sdl": "entity"
@@ -712,17 +676,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -806,10 +765,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexIncident",
         "type": "object",
         "x-sdl": "entity"
@@ -876,17 +831,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -970,10 +920,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexIncident",
         "type": "object",
         "x-sdl": "entity"
@@ -1020,17 +966,12 @@
           "CortexAlert": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1123,10 +1064,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CortexAlert",
             "type": "object",
             "x-sdl": "entity"
@@ -1134,17 +1071,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1210,10 +1142,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "AlertList",
         "type": "object",
         "x-sdl": "entity"
@@ -1260,17 +1188,12 @@
           "CortexEndpoint": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1363,10 +1286,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CortexEndpoint",
             "type": "object",
             "x-sdl": "entity"
@@ -1374,17 +1293,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1450,10 +1364,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "EndpointList",
         "type": "object",
         "x-sdl": "entity"
@@ -1496,17 +1406,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1599,10 +1504,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexEndpoint",
         "type": "object",
         "x-sdl": "entity"
@@ -1645,17 +1546,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1748,10 +1644,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexEndpoint",
         "type": "object",
         "x-sdl": "entity"
@@ -1797,17 +1689,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1900,10 +1787,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexEndpoint",
         "type": "object",
         "x-sdl": "entity"
@@ -1944,17 +1827,12 @@
           "CortexIoc": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2042,10 +1920,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CortexIoc",
             "type": "object",
             "x-sdl": "entity"
@@ -2053,17 +1927,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2129,10 +1998,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IocList",
         "type": "object",
         "x-sdl": "entity"
@@ -2205,17 +2070,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2303,10 +2163,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "CortexIoc",
         "type": "object",
         "x-sdl": "entity"
@@ -2349,17 +2205,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2422,10 +2273,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -2460,17 +2307,12 @@
           "CortexScript": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2536,10 +2378,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "CortexScript",
             "type": "object",
             "x-sdl": "entity"
@@ -2547,17 +2385,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2623,10 +2456,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ScriptList",
         "type": "object",
         "x-sdl": "entity"
@@ -2690,17 +2519,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2756,10 +2580,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ActionResultRef",
         "type": "object",
         "x-sdl": "entity"
@@ -2802,17 +2622,12 @@
           "ScriptRunResult": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2883,10 +2698,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "ScriptRunResult",
             "type": "object",
             "x-sdl": "entity"
@@ -2894,17 +2705,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2970,10 +2776,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ScriptRunResultList",
         "type": "object",
         "x-sdl": "entity"
@@ -3014,17 +2816,12 @@
           "AuditFinding": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3092,10 +2889,6 @@
                 "type": "string"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "AuditFinding",
             "type": "object",
             "x-sdl": "entity"
@@ -3103,17 +2896,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3199,10 +2987,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "AuditReport",
         "type": "object",
         "x-sdl": "entity"
@@ -3217,95 +3001,12 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 587,
+  "icon_size_bytes": 953,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
     }
   },
-  "panels": [
-    {
-      "panel_id": "cortex_sidebar",
-      "slot": "left",
-      "title": "Cortex XDR",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
-      "panel_id": "cortex_connect_help",
-      "slot": "overlay",
-      "title": "Где взять API key Cortex XDR?",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
-      "panel_id": "cortex_center",
-      "slot": "center",
-      "title": "",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
-      "panel_id": "cortex_incidents",
-      "slot": "center",
-      "title": "Incidents",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": true
-    },
-    {
-      "panel_id": "cortex_alerts",
-      "slot": "center",
-      "title": "Alerts",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": true
-    },
-    {
-      "panel_id": "cortex_endpoints",
-      "slot": "center",
-      "title": "Endpoints",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": true
-    },
-    {
-      "panel_id": "cortex_iocs",
-      "slot": "center",
-      "title": "IOCs",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": true
-    },
-    {
-      "panel_id": "cortex_audit",
-      "slot": "center",
-      "title": "Health audit",
-      "tree": {},
-      "icon": "",
-      "refresh": "manual",
-      "center_overlay": true
-    },
-    {
-      "panel_id": "cortex_settings",
-      "slot": "center",
-      "title": "Cortex XDR settings",
-      "tree": {},
-      "icon": "Settings",
-      "refresh": "manual",
-      "center_overlay": true
-    }
-  ],
   "secrets": [
     {
       "name": "cortex_xdr_connections",
@@ -3314,6 +3015,107 @@
       "write_mode": "both",
       "max_bytes": 16384,
       "scope": "user"
+    }
+  ],
+  "panels": [
+    {
+      "panel_id": "cortex_sidebar",
+      "slot": "left",
+      "title": "Cortex XDR",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_connect_help",
+      "slot": "overlay",
+      "title": "Где взять API key Cortex XDR?",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_center",
+      "slot": "center",
+      "title": "",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_incidents",
+      "slot": "center",
+      "title": "Incidents",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_alerts",
+      "slot": "center",
+      "title": "Alerts",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_endpoints",
+      "slot": "center",
+      "title": "Endpoints",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_iocs",
+      "slot": "center",
+      "title": "IOCs",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_audit",
+      "slot": "center",
+      "title": "Health audit",
+      "tree": {},
+      "icon": "",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
+    },
+    {
+      "panel_id": "cortex_settings",
+      "slot": "center",
+      "title": "Cortex XDR settings",
+      "tree": {},
+      "icon": "Settings",
+      "refresh": "manual",
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ]
 }

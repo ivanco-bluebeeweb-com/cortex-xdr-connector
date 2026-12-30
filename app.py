@@ -64,3 +64,13 @@ async def health_check(ctx) -> dict:
     does not call out to Cortex XDR itself (that would burn API quota on
     every platform health probe)."""
     return {"status": "ok"}
+
+# Declared secrets (SDK 6.21.0 manifest parity)
+ext.secret(
+    name='cortex_xdr_connections',
+    description="JSON array of connected Cortex Xdr accounts/credentials (or pending OAuth state). Managed by the app's connect/disconnect tools.",
+    required=False,
+    write_mode='both',
+    max_bytes=16384,
+    scope='user',
+)
